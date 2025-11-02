@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+
+# Envs
+.venv/
+.env
+.env.*
+
+# Data & outputs
+data/
+outputs/
+plots/
+
+# OS/Editor
+.DS_Store
+.vscode/
